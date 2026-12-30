@@ -1,0 +1,2 @@
+-keep class dev.auroxion.npvforge.codec.** { *; }
+-dontwarn org.jetbrains.annotations.**
